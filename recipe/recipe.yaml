@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: edn_format
-  version: 0.8.0
+  version: "0.9.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: a0febbe33b44f18f8c1d8e767eda282c4c30344ce1975fda7f2362412893b192
+  sha256: 16efd94b76015122393f0f97e373a24f9f4c62591e0fee8a435c48e08e30ad07
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
