@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: edn_format
-  version: "0.10.0"
+  version: "0.10.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: d8a98fe12b929bcff2027de231a3200861bc2f524ca98a067b14daa6f4fb08d4
+  sha256: ddb181f168c337727390ce58876a96a59cea384b046967fcd07ea232e9771e74
 
 build:
   number: 0
